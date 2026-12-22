@@ -1,55 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Berkcan Çelik - GitHub profili">
   <defs>
-    <!-- Arka plan -->
+    <!-- Gece göğü / koyu orman zemini -->
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070b16" />
-      <stop offset="0.55" stop-color="#0b1224" />
-      <stop offset="1" stop-color="#140a20" />
+      <stop offset="0" stop-color="#070a08" />
+      <stop offset="0.5" stop-color="#0e130f" />
+      <stop offset="1" stop-color="#171208" />
     </linearGradient>
 
-    <!-- Neon ışıklar -->
-    <radialGradient id="glowGreen" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#39ff8b" stop-opacity="0.30" />
-      <stop offset="1" stop-color="#39ff8b" stop-opacity="0" />
+    <!-- Altın ışıklar -->
+    <radialGradient id="goldGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0c96a" stop-opacity="0.34" />
+      <stop offset="0.55" stop-color="#c9a227" stop-opacity="0.12" />
+      <stop offset="1" stop-color="#c9a227" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glowPink" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ff3d8b" stop-opacity="0.28" />
-      <stop offset="1" stop-color="#ff3d8b" stop-opacity="0" />
+    <radialGradient id="emberGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d9772b" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#d9772b" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#3de1ff" stop-opacity="0.22" />
-      <stop offset="1" stop-color="#3de1ff" stop-opacity="0" />
+    <radialGradient id="forestGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2f5d3a" stop-opacity="0.30" />
+      <stop offset="1" stop-color="#2f5d3a" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Izgara -->
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#3de1ff" stroke-opacity="0.06" stroke-width="1" />
-    </pattern>
-
-    <!-- Neon başlık gradyanı -->
-    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#39ff8b" />
-      <stop offset="0.5" stop-color="#3de1ff" />
-      <stop offset="1" stop-color="#ff3d8b" />
+    <!-- Başlık altını -->
+    <linearGradient id="titleGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0bf" />
+      <stop offset="0.35" stop-color="#f0c96a" />
+      <stop offset="0.7" stop-color="#c9a227" />
+      <stop offset="1" stop-color="#8a6a1f" />
     </linearGradient>
 
-    <!-- Yılan gradyanı -->
-    <linearGradient id="snakeGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#39ff8b" />
-      <stop offset="0.6" stop-color="#3de1ff" />
-      <stop offset="1" stop-color="#ff3d8b" />
+    <!-- Halka altını -->
+    <linearGradient id="ringGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3c4" />
+      <stop offset="0.3" stop-color="#f0c96a" />
+      <stop offset="0.65" stop-color="#b8860b" />
+      <stop offset="1" stop-color="#6b4e12" />
     </linearGradient>
 
     <!-- Parlama filtreleri -->
     <filter id="glow" x="-30%" y="-60%" width="160%" height="220%">
-      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feGaussianBlur stdDeviation="7" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
-    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="5" result="blur" />
+    <filter id="ringGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -59,49 +65,117 @@
 
   <!-- Zemin -->
   <rect width="1200" height="300" rx="24" fill="url(#bg)" />
-  <rect width="1200" height="300" rx="24" fill="url(#grid)" />
+
+  <!-- Yıldızlar -->
+  <g fill="#f5e6b8">
+    <circle cx="86" cy="34" r="1.3" opacity="0.7" />
+    <circle cx="212" cy="62" r="1" opacity="0.5" />
+    <circle cx="338" cy="28" r="1.5" opacity="0.8" />
+    <circle cx="472" cy="54" r="1" opacity="0.45" />
+    <circle cx="604" cy="24" r="1.2" opacity="0.65" />
+    <circle cx="742" cy="50" r="1" opacity="0.5" />
+    <circle cx="880" cy="30" r="1.4" opacity="0.75" />
+    <circle cx="1012" cy="58" r="1" opacity="0.5" />
+    <circle cx="1128" cy="34" r="1.3" opacity="0.7" />
+    <circle cx="164" cy="98" r="1" opacity="0.4" />
+    <circle cx="1068" cy="92" r="1" opacity="0.45" />
+    <circle cx="512" cy="92" r="0.9" opacity="0.35" />
+  </g>
 
   <!-- Işık lekeleri -->
-  <circle cx="140" cy="40" r="280" fill="url(#glowGreen)" />
-  <circle cx="1080" cy="260" r="300" fill="url(#glowPink)" />
-  <circle cx="640" cy="0" r="240" fill="url(#glowCyan)" />
+  <circle cx="120" cy="150" r="230" fill="url(#goldGlow)" />
+  <circle cx="640" cy="110" r="380" fill="url(#goldGlow)" opacity="0.55" />
+  <circle cx="60" cy="270" r="240" fill="url(#forestGlow)" />
+  <circle cx="1140" cy="250" r="260" fill="url(#emberGlow)" />
 
-  <!-- Köşe süsleri -->
-  <path d="M36 92V52a16 16 0 0 1 16-16h44" fill="none" stroke="#39ff8b" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round" />
-  <path d="M1164 208v40a16 16 0 0 1-16 16h-44" fill="none" stroke="#ff3d8b" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round" />
+  <!-- Sisli dağlar -->
+  <path d="M0 300V226l70-34 54 26 78-58 64 44 86-70 72 58 70-38 92 62 66-30 84 40 76-56 88 62 60-30 60 38v68z" fill="#111a14" opacity="0.85" />
+  <path d="M0 300v-40l92-30 70 24 96-48 84 40 100-42 88 44 110-34 96 40 84-26 98 32 82-30 100 40v30z" fill="#0a100c" />
+  <path d="M0 300v-20l120-16 110 14 130-22 120 20 140-16 130 18 140-14 120 12 100-14 90 18v20z" fill="#060a07" />
 
-  <!-- Yılan yolu (soluk iz) -->
-  <path d="M-40 252H360V214H700V252H1240" fill="none" stroke="#3de1ff" stroke-opacity="0.10" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Halka (amblem) -->
+  <g>
+    <!-- Nefes alan altın hale -->
+    <circle cx="118" cy="148" r="70" fill="url(#goldGlow)">
+      <animate attributeName="opacity" values="0.85;0.45;0.85" dur="4.5s" repeatCount="indefinite" />
+    </circle>
 
-  <!-- Hareket eden neon yılan -->
-  <path d="M-40 252H360V214H700V252H1240" fill="none" stroke="url(#snakeGrad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="220 1136" stroke-dashoffset="0" filter="url(#soft)">
-    <animate attributeName="stroke-dashoffset" from="0" to="-1356" dur="5s" repeatCount="indefinite" />
-  </path>
+    <!-- Halkanın etrafında dönen yazıt izi -->
+    <circle cx="118" cy="148" r="62" fill="none" stroke="#e0b85c" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="3 9 14 6 2 11 8 7" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0 118 148" to="360 118 148" dur="42s" repeatCount="indefinite" />
+    </circle>
 
-  <!-- Yem noktaları -->
-  <circle cx="404" cy="214" r="5" fill="#ff3d8b" filter="url(#soft)">
-    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite" />
-  </circle>
-  <circle cx="744" cy="252" r="5" fill="#39ff8b" filter="url(#soft)">
-    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="0.6s" repeatCount="indefinite" />
-  </circle>
+    <!-- Halkanın kendisi -->
+    <circle cx="118" cy="148" r="44" fill="none" stroke="url(#ringGold)" stroke-width="13" filter="url(#ringGlow)">
+      <animate attributeName="opacity" values="1;0.82;1" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="118" cy="148" r="44" fill="none" stroke="#fff3c4" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="58 220" stroke-linecap="round" transform="rotate(-140 118 148)" />
+    <circle cx="118" cy="148" r="36" fill="none" stroke="#4a350d" stroke-opacity="0.7" stroke-width="1.5" />
+
+    <!-- Halkanın üstündeki kıvılcım -->
+    <circle cx="152" cy="118" r="3.2" fill="#fff8dc" filter="url(#soft)">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
 
   <!-- Başlık -->
-  <text x="600" y="140" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="84" font-weight="800" letter-spacing="14" fill="url(#titleGrad)" filter="url(#glow)">
+  <text x="640" y="142" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" letter-spacing="11" fill="url(#titleGold)" filter="url(#glow)">
     BERKCAN ÇELİK
-    <animate attributeName="opacity" values="1;1;0.78;1;0.92;1;1" dur="6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;1;0.9;1;0.96;1" dur="7s" repeatCount="indefinite" />
   </text>
 
   <!-- Alt başlık -->
-  <text x="600" y="196" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="21" letter-spacing="4" fill="#d7e3ff" fill-opacity="0.86">
-    &lt; yazılım geliştirici • öğrenmeye devam /&gt;
+  <text x="640" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" letter-spacing="3" fill="#e8dcc0" fill-opacity="0.9">
+    yazılım geliştirici • öğrenmeye devam
   </text>
 
-  <!-- Terminal imleci -->
-  <rect x="800" y="176" width="11" height="22" rx="2" fill="#39ff8b" filter="url(#soft)">
-    <animate attributeName="opacity" values="1;1;0;0;1;1" dur="1.1s" repeatCount="indefinite" />
-  </rect>
+  <!-- Süslü ayraç -->
+  <g stroke="#c9a227" stroke-opacity="0.65" stroke-width="1.5" fill="none">
+    <path d="M336 224h110" />
+    <path d="M834 224h110" />
+  </g>
+  <path d="M322 220l4 4-4 4-4-4z" fill="#e0b85c" />
+  <path d="M958 220l4 4-4 4-4-4z" fill="#e0b85c" />
+
+  <!-- Tolkien sözü -->
+  <text x="640" y="231" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" letter-spacing="1.2" fill="#d9c48c" fill-opacity="0.9">
+    “Not all those who wander are lost.”
+  </text>
+
+  <!-- Yükselen kıvılcımlar -->
+  <g fill="#f0c96a">
+    <circle cx="246" cy="290" r="2">
+      <animate attributeName="cy" values="296;40" dur="11s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.9;0.6;0" dur="11s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="905" cy="290" r="1.6">
+      <animate attributeName="cy" values="296;60" dur="9s" begin="1.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.8;0.5;0" dur="9s" begin="1.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1042" cy="290" r="2.2">
+      <animate attributeName="cy" values="296;70" dur="13s" begin="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.85;0.4;0" dur="13s" begin="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="430" cy="290" r="1.4">
+      <animate attributeName="cy" values="296;90" dur="10s" begin="4.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.7;0.3;0" dur="10s" begin="4.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="770" cy="290" r="1.8">
+      <animate attributeName="cy" values="296;50" dur="12s" begin="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.8;0.45;0" dur="12s" begin="6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Köşe süsleri -->
+  <g fill="none" stroke="#c9a227" stroke-opacity="0.6" stroke-width="2.5" stroke-linecap="round">
+    <path d="M36 88V52a16 16 0 0 1 16-16h40" />
+    <path d="M1164 212v36a16 16 0 0 1-16 16h-40" />
+  </g>
+  <g fill="#e0b85c" opacity="0.85">
+    <path d="M44 104l4 4-4 4-4-4z" />
+    <path d="M1156 188l4 4-4 4-4-4z" />
+  </g>
 
   <!-- Çerçeve -->
-  <rect x="1.5" y="1.5" width="1197" height="297" rx="23" fill="none" stroke="#3de1ff" stroke-opacity="0.28" stroke-width="3" />
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="23" fill="none" stroke="#c9a227" stroke-opacity="0.35" stroke-width="3" />
 </svg>
